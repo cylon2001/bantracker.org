@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-02",
+      "platform": "WhatsApp",
+      "title": "WhatsApp says Russia tried to fully block service to push state app - DD News",
+      "summary": "Reported by DD News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUpCaHFvWFVGS3RpMXZrNWtMQ3RJM0NPY1A3QjFJTmJtd3BobXd5VV9PTC1idW5XUDBRWlpuZ1lRenNzS091YmJ1Z3RCZGIwNUhsTm1ib210Um5jMXRzNDJ0OUlYMGptRTdJcnpQdWVWd1Rpa3lVbFBpd003TEo4MW1vbTZjTjNHY0RkWThObmVfenduYWJKVQ?oc=5",
+      "country": "Russia"
+    },
     {
       "date": "2026-12-01",
       "platform": "Telegram",
@@ -31,6 +39,14 @@
       "title": "France orders Meta, Telegram and X to block sanctioned Russian accounts - Operativ Məlumat Mərkəzi",
       "summary": "Reported by Operativ Məlumat Mərkəzi",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSmtRZzljai1DaEt6ZXhTZnFUWGpOcTExOE9WNVBuakdGV21zVk1iZXEtc2d0TGtZUkVObVhlN3JDQ0RyRUI0RFFJN2JWNEp1SEo5N0d5NzU2bThIR2E1c0I3SzA1TFJiMzVMelJWOGRZaksyQUtyb01MMTcwdEFWMWZGX2RyemhfWkhKV0hsLTQ5YzFoMGhDVHBaSTFLdlNUT0JmTTAzemhaUQ?oc=5",
+      "country": "Russia"
+    },
+    {
+      "date": "2026-11-30",
+      "platform": "Telegram",
+      "title": "France orders Meta, Telegram, and X to block sanctioned Russian media accounts - A News",
+      "summary": "Reported by A News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkpYNlV6LUFpbVNIc3I3TDRJMGhmcW8yekhKVzRhdnV2X2xkRDhZVjdKelFHS3lJZmRoMWZlam9aU19GNnpuRmhmNmR2Nk94NmZEUi1KQ1BhZzdSbG5kaGZMMGJaRkNkem1UR2o1eHRwcTY0MUh1TDdydkhLRk94a0FobWNOLXdPcDRVSDlOV010bEpKSGJiUWhrQ1R3WmIzdTdRNGtVUHU2dW1tQzlfelVqNGhFZnln?oc=5",
       "country": "Russia"
     },
     {
@@ -464,22 +480,6 @@
       "summary": "Reported by BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CcnBRdmg1QmNldnBUeWJwWXlsQmZFTFhhQlhPRS02ZVdEVmRMSkVwa2NIYkxiWkNiNGNQQW5yaHk1RFI0eC13aUtpVm56VVlDN2tFNXNpdXQwU1E4UlhySF9sd09iRWFoLXpENXlHdGNTWElCZXc?oc=5",
       "country": "India"
-    },
-    {
-      "date": "2026-10-02",
-      "platform": "Messenger",
-      "title": "Parents win as 'rip-off' airline seat fees are scrapped - messengernewspapers.co.uk",
-      "summary": "Reported by messengernewspapers.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHZsNUZLdVJYZ2lMcXpZS3h5dWpYaktfcDc1V2x5LVhhdm9XbTl4QjlvZmdfU3ZuR3VEY2lJQ01oWkN3RFV0WUsyWDUxNXV3SW02ZVlnOGUtcWozd01CYkNMRi1KcHVQN0M5NEhWbnlIbWprNzd1VG1QQi1aZ2JpUUVMbnJmamI2N2hIS2c5T1BlSDBSNDUwbjBVazloMGM?oc=5",
-      "country": "United Kingdom"
-    },
-    {
-      "date": "2026-10-02",
-      "platform": "Telegram",
-      "title": "Russia restricts Telegram as it pushes state-backed rival - Euronews.com",
-      "summary": "Reported by Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1V6VDl0MEYwXzREZzNlWlFTYU5wblI5c2NxTDdoLTN3X2sybDBlYXk1SXdsemdHWEI4RGdCUERIRWlnUzBYXzE1T1J1Nm1ObEdRVzhMNkwwS0d1TTd2cmFWN2xQWDVJcGc4LWlWS29ITWFqM2E3emtvblI1MzFuM0IyTFJaS1JZWHE2bzVVUm9aMFVEd1RHcFE5bGJDcjRvQ29NMURMU1Boc250XzVIWjZxUjByeWQ3U254LXl3?oc=5",
-      "country": "Russia"
     }
   ]
 }
