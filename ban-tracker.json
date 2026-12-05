@@ -2,6 +2,14 @@
   "updated": "2026-12-05",
   "items": [
     {
+      "date": "2026-12-05",
+      "platform": "WhatsApp",
+      "title": "Kashmir Times’ YouTube, WhatsApp channels blocked in India; editor alleges coordinated targeting - Millat Times",
+      "summary": "Reported by Millat Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNalhKQXZBblQtdDFvVXhNWHZybHl0TTdhVWYteDNyMndlQ3lmX2lrZXRKSUpxM05PczgzLUpPdmpPZHJrLVNnZWt2cVVFSUFaTXlOc2thUjhjeUxWMHBfbUxJNnJTclJkS1BiUDBTa3BlMVFrRHFBbTZ0bzFNYmstMXFPd25CZE5hbVo3MklKOVplNzcxdi1lR3YzN00zZENDUHBtYUNkR2VsbllQV3RuUDl0N1lTU0RIdUE?oc=5",
+      "country": "India"
+    },
+    {
       "date": "2026-12-04",
       "platform": "WhatsApp",
       "title": "WhatsApp account banned: Here are steps you should follow to recover your account - The Times of India",
@@ -24,6 +32,14 @@
       "summary": "Reported by DD News",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUpCaHFvWFVGS3RpMXZrNWtMQ3RJM0NPY1A3QjFJTmJtd3BobXd5VV9PTC1idW5XUDBRWlpuZ1lRenNzS091YmJ1Z3RCZGIwNUhsTm1ib210Um5jMXRzNDJ0OUlYMGptRTdJcnpQdWVWd1Rpa3lVbFBpd003TEo4MW1vbTZjTjNHY0RkWThObmVfenduYWJKVQ?oc=5",
       "country": "Russia"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "Telegram",
+      "title": "France Telegram Case Turns 2: Is Durov Being Prosecuted for Saying No? - BeInCrypto",
+      "summary": "Reported by BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBReDdQMlNiSldUV21LTmQ0N05wbk5FXzVoZ3RGS0F2bS1uUk5XZnFPbVR1UGhSUGVpb2xVZ3gzYUlGeHAwMVE3V05PcXlKSlAtNnE0bVpTY2tpME10OGZPYVZWd3hrbjFHUm5xMUU0Zw?oc=5",
+      "country": "France"
     },
     {
       "date": "2026-12-01",
@@ -464,22 +480,6 @@
       "summary": "Reported by Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nTURsazBHTTV1MHlSOWtDeUFaVWU4TDk5TkxFbVNCd1lnckdkenRzTlVORThpVFdxWEJUSzZwSm92aGVHeUdGQXoycUFlSEJ1MWxCSV9CSy1YSDhkZm9j?oc=5",
       "country": "United Kingdom"
-    },
-    {
-      "date": "2026-10-04",
-      "platform": "WhatsApp",
-      "title": "WhatsApp's restricted chat feature is now available to these users - The Times of India",
-      "summary": "Reported by The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWXdwTDMtUk9zS1c5VGZ4VnUyODhNakt0UDZjRkFpT05VQzV0ZXNKemc0anJrM0RUZGpWVFRaX3VzVC0tb0FZTHI3SW5oSEV6WGMzbmtTcVZneWl2SkQ5UVdLdVY5WXU1VS16UjZqaFdGd2NUOVgtNHRLbDJsd25RbzZUVUdVdHdidEFQSVozU1VUczR1VVd1ME5nbEtoU0xIanBkb01TY19DOFJvVl9RcURrVV9tY3VfYVg3aDBKYm03VUlFdkd3ZURVNDN1NmNfWlhodmtqc1FzQlltdVHSAeMBQVVfeXFMTlI3YmZrZ3BTdFlGZk4tY091TDFUdFVPNS14b3k1bHZPQnN5ejZJdmd1R1N1bFdERk5zcXU3TXpyd0dmeTRac21zM2p2RnMwMmREcjFXQ0FjWG5GZGxfNmhxb2w4U1V1cUN5bXNiQXAtZmxraWNIMUF4V3pLek5xTDFUZ2dTalRUWTY2RmEyMmxqTFZyTS1ORGx4dDMtd1dqMGVMVFNISzJYUE96LWhjUnF2dDE3THlzVWFkVjVWb3p4S1k5bjVjWHJZUnFVWWpsdk1KRTRaV0tiMlZYUUUzTTFrMmc?oc=5",
-      "country": "India"
-    },
-    {
-      "date": "2026-10-04",
-      "platform": "WhatsApp",
-      "title": "WhatsApp Restricted Chat beta expands to Android and iOS - Tbreak UAE",
-      "summary": "Reported by Tbreak UAE",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wVS03VjN4MGxTNnJqZmFFVlUzZ3RXUk1TelBqaXdTOFJCZWw0RjhZMGhJR3g1cHBrdVF3ZEZQdXNVeDg2YkRpdHZmeGVtUzM3N0p2a05JYzBuci1OWEhVRFl2dDNndVgyNXdZNmhR?oc=5",
-      "country": "UAE"
     }
   ]
 }
