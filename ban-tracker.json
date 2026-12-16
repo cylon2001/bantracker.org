@@ -2,6 +2,22 @@
   "updated": "2026-12-16",
   "items": [
     {
+      "date": "2026-12-16",
+      "platform": "WhatsApp",
+      "title": "Meta’s Muse Arrives in India After WhatsApp Restricts Rival AI Agents - Analytics India Magazine",
+      "summary": "Reported by Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGlObkQ1bDltdXM5R3ZjdHBGSlNtd1RnUWtDZmxOQXpnNnEtbEY5VUM3Yk1IM05RdjRfLWk3clVULTAxeUlZMUJldmxqVF93SFI4ZUoxMXZEa29sNG1vTjVfWVA4N214azRBWkN1MnlybGhyRnpkZFRPeHVmU0VYX1VTcnlEeC0tck1GaUV0Z0FHVjRUc3dhaWlaQVpfSmRuSE9Xb3QzMTk0UQ?oc=5",
+      "country": "India"
+    },
+    {
+      "date": "2026-12-16",
+      "platform": "WhatsApp",
+      "title": "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp? - MediaNama",
+      "summary": "Reported by MediaNama",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUFIaG5Md0pZOFNmSTZRbWRIc3lwc05TRU42MElEU2gxMjM3SUlCOW1oZ1V4dGMwUkV0dk8xaGR5eHl0WWQzWmxUMWxRR3lmQlRZVjJxdTJWaWJfRUU1enpySmRnaklrYjk5emlyWjFvX256RjB0Q0oxc0pJWElmbGZVNWoxZkZULWtONXpRNFR3ZE5ObnJBdA?oc=5",
+      "country": "India"
+    },
+    {
       "date": "2026-12-15",
       "platform": "WhatsApp",
       "title": "UK regulator steps in over Meta's WhatsApp AI agent ban - Neowin",
@@ -96,6 +112,14 @@
       "summary": "Reported by CyberSecurityNews",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DcDVwc25mVl9uSnBpYmE2Mkx4RXFnYl9NRmpycUM0WHNTaVhuTDZzclRBOFlvXzByaUxXcGVjUjR3YXlCd2YweExiM1RyN0g2Z1FSLTdMNl9tamNrb21kenk0U1lldTd5UVhnNEl1QmhPd9IBd0FVX3lxTE5lclhIdXhFNXFOTGE1MkhtMXNyWGdyamZFRnUtdXRQemxuaW1fb2w5OXhGX0Y0eFl2RUZnTTAxVTg0Sy1KYm5fR213NHhOUkh0SHM4Zl95Y1BfY2xjMk5WYUthOEROaFh2WDA0UnlycVRCdG1BWFk4?oc=5",
       "country": "India"
+    },
+    {
+      "date": "2026-12-14",
+      "platform": "Telegram",
+      "title": "Russia to enforce ban on Telegram, YouTube advertising - Latest news from Azerbaijan",
+      "summary": "Reported by Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeGRxcUZLZVBoWjdvVkRITzJsNzlTa0NaUVhkeE9jN0QzZTdBRzl4UGI0blJWSlpUVHJlbWduclp6eDFWUGgzc2g0YzRqa3lBZWdMS2tGRTUxTWw3RFFSVGlLaUV6ZlZmQkl3TUVwZnZWNm9rcjYyc1lsUjRqRklBNA?oc=5",
+      "country": "Russia"
     },
     {
       "date": "2026-12-13",
@@ -456,30 +480,6 @@
       "summary": "Reported by Messenger Newspapers",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckw4TWxUVEptVEdDNXZlbmE0cEdYalM5bFROTEF6bklfRFFlRDdiLVJ5NnNoZF91QnVFTGh2MUxwNlNQQ1VfY2g3ZEpUem5fMWEySkZxMnVVcTA3dTZxNXgtX09RMzdtTUYydDFucEJyd3VxSlFOVVJFVlN6Q0JLQ0R3elctYTZlNWFGNzAzVHdaWk9CVUE?oc=5",
       "country": "United Kingdom"
-    },
-    {
-      "date": "2026-11-17",
-      "platform": "Telegram",
-      "title": "Iraq decides to block Telegram over regulatory violations - chinadailyhk",
-      "summary": "Reported by chinadailyhk",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ga3VmSkVDTFNxdzVGOTV6cnU5N1p2RWZPRWtOaDBYYjZyVjQyWU1wdzN0UEdwbGJXdVR1SHhsaEVjTmNQSjlWMGppZWhEWTB6OXRlcy1rYU0?oc=5",
-      "country": "China"
-    },
-    {
-      "date": "2026-11-16",
-      "platform": "Telegram",
-      "title": "Йорданія заблокувала Telegram через загрози безпеці - UkrMedia News",
-      "summary": "Reported by UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9icUVJMUZxU0txUFlyWDlLcnJDbjg4Q0U2cUpZQnNhMUV0RlVLc2xqTld6M0M1cmc0OU5YaWdCZE9uNHBZQW5VcmZvRk9URG42WWh4cW9QRENRSkhyV3RJc3A2b0RVNzlmdFhaU0RCWQ?oc=5",
-      "country": "United Kingdom"
-    },
-    {
-      "date": "2026-11-16",
-      "platform": "Telegram",
-      "title": "Iraq, Jordan ban UAE-backed Telegram over security concerns: What to know - Al-Monitor",
-      "summary": "Reported by Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUljR3pKYXh5bGYzYmx5dExkcnVSQ0xMaVJUOWhFelltZHF6YU1UUUFiWFRsN3V6eklKb3VEUjQ4Vnp0UEVhOUIwWUpRb3hIR2l4QjN5cXNmY3BpSkpyel9PSmt4Sk15QTJDSzVEN2hhS2U3OEh2SWR3VmhmX3gzcmdIaDZRWlRxZy11RTdmS3VaUll5RGl4WHBham1tNC0yN1VoaXQ5MDZOWjR2LWo2TGo1UQ?oc=5",
-      "country": "UAE"
     }
   ]
 }
