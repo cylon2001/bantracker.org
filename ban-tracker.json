@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "date": "2026-12-21",
@@ -16,6 +16,22 @@
       "summary": "Reported by TechPana",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSHBHcTNVVnp1OE9SdFBrR25VREE5LXNHbkpOcWRxSDdWYXphcjhIUzJOOW9Yajl2eHhUWTlzdDlfcGRZcXBFTmFKbUxHOVhOZ2JTNV9KRzFQcG1vYm42R2F3eG1sN3REckt2d3d3YlRqTm5uUDlZUXhlWVpzUnFRbHlFU1M?oc=5",
       "country": "India"
+    },
+    {
+      "date": "2026-12-21",
+      "platform": "Telegram",
+      "title": "How Telegram became the favorite app of Sudan’s alleged genocidaires - Coda Story",
+      "summary": "Reported by Coda Story",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlpBeUJrbl8yV0lnSlRrWllsVTZUQUNEdl80am9xdzI4QjRHT3V6NUNUa3BBdjJnbVpwUHBMS3FWdkp1YnhJT01jT051WFpzcFlXdm5HNHFqN04wU0xVcEMzMzU5WFNUT09hY0l0UnBhZVA2ekc4UmxISWJ0R2Y0SnZwejRpSl9TNUdhZkZ2VW9RS2hfUmE4NmlkelRTMFZtRld3VHZpTGVmQUxUNkd4SldZaw?oc=5",
+      "country": "Sudan"
+    },
+    {
+      "date": "2026-12-21",
+      "platform": "Telegram",
+      "title": "Roskomnadzor has started blocking Telegram - UkrMedia News",
+      "summary": "Reported by UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96Y3JTaWdJT2dFVWFDNkMxUG03N0ZsU0Z6dGUtNG9IUXkwaThTcHNEYzA0OWctWFRyVTRuZDZZdVBxbDB3RDNtNWZ0OVh6ckJ2Snd5Qk1veFdsUFEzMnBQaTZTanpPSGJZbEQ0dXZYWmdtNW8?oc=5",
+      "country": "United Kingdom"
     },
     {
       "date": "2026-12-20",
@@ -463,22 +479,6 @@
       "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp - Howl.Link",
       "summary": "Reported by Howl.Link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FcWZNVzRXWEhvWHUzTzl5MjNUYVE3TjdNTFpkWTdiNll5X0dZUFhQbFFRdE1CZExoc2Jz?oc=5",
-      "country": "United Kingdom"
-    },
-    {
-      "date": "2026-12-09",
-      "platform": "WhatsApp",
-      "title": "UK CMA Opens Meta WhatsApp Probe Over Blocked Rival AI Agents - explainx.ai",
-      "summary": "Reported by explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2dPSEFoYi1wSXY0SEMtM3hIdDRsRmF6Z0ZYRmw4SEdoaHB5Yy1NV2V1OWdRb09UaXNVRldlN3pXUUhXTGg5ZlZzVEw4VWprSEtUN3NOd1VHRjJqQnJhV3BPZnE2eFV0M1VjZmVZMGEyOWxJZm45c0lXZFJMLUFTZHFWbFV5d1NQUy1mRC1kNDNqdnpBVTRGNzdJczRHZGs?oc=5",
-      "country": "United Kingdom"
-    },
-    {
-      "date": "2026-12-09",
-      "platform": "WhatsApp",
-      "title": "UK CMA Probes Meta’s WhatsApp Restrictions on Rival AI Agents - Unite.AI",
-      "summary": "Reported by Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUFMMUtkVmlrMWRvd1Vidm90TlFPZVhmeE9CZC04dmVpaUN3WWkwQ0dVc0NMUURRb3ZlUzYwWnpPUWpSSzMxMjhPMjJvRXR4X3JBUjJCVWJ0X1NIejdEQWhGYXJhOC1wQjIxdW5iV3V3SXpiMkJmTTIwd0ZPZ01vUlFaaldCMFpqcGc?oc=5",
       "country": "United Kingdom"
     }
   ]
